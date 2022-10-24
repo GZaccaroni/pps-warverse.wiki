@@ -1,2 +1,3 @@
-Welcome to the pps-warverse wiki!
-Prova di modifica
+Welcome to the warverse wiki!
+
+Warverse è un simulatore di guerra
