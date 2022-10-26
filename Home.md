@@ -6,7 +6,7 @@ Si vuole realizzare un software che simuli la guerra e le relazioni tra diversi 
 * Risorse
 * Un esercito
 * Relazioni Interstatali
-* Area
+* Coordinate dei vertici degli Stati
 
 La popolazione è formata da un numero variabile di abitanti distribuiti equamente sull'area dello stato. Le persone producono risorse che servono a portare avanti la guerra. Le risorse vengono consumate dall'esercito durante il conflitto.
 L'esercito è formato da un numero variabile di unità, esistono due tipi di unità: quelle di precisione e quelle che infliggono danni ad area.  
