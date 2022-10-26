@@ -8,7 +8,24 @@
 
 ## Utente
 2. Requisiti Utente
-   
+   * Configurazione delle caratteristiche iniziali della simulazione
+      * Impostazioni dei singoli Stati
+         * Nome 
+         * Popolazione
+         * Risorse espresse in valore di ricchezza
+         * Coordinate dei vertici dello Stato
+         * Numero di singole unità che compongono l'esercito
+      * Definizione delle relazioni tra tutti gli Stati
+      * Caratteristiche delle singole unità
+         * Nome
+         * Probabilità di successo
+         * Gittata 
+         * Velocità di spostamento
+         * Propria posizione 
+         * Numero di utilizzi giornaliero
+         * Consumo di risorse per giorno di guerra.
+         * l'area di danno (solo unità ad area) 
+
 
 ## Funzionali
 2. Requisiti Funzionali
