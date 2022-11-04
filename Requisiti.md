@@ -60,7 +60,7 @@
 
 ## Non Funzionali
 4. Requisiti Non Funzionali
-   * Estendibilità del sistema
+   * Il sistema deve essere facilmente estendibile con nuovi moduli o funzionalità
    * L’applicazione deve funzionare correttamente su diversi sistemi operativi: Linux, Windows, Mac OS
    * Il sistema deve essere reattivo rispetto alle interazioni dell'utente
 
