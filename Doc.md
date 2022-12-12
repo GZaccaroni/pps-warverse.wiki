@@ -5,12 +5,12 @@ L'obiettivo di questo sprint è stato quello di definire e puntualizzare i requi
 
 requisiti e mockup da aggiungere
 
+## Sprint Review
+Durante la review è stata una revisione dei documenti prodotti dal team insieme al Committente e al Product Owner. Entrambi hanno concordato che il goal dello sprint è stato raggiunto e che il team è pronto a svolgere il progetto nei prossimi sprint.
+
 ## Sprint Retrospective
 Il team è stato soddisfatto della scelta di utilizzare più tempo per definire i parametri e il comportamento del sistema, questo ha permesso di allineare tutto il team sui requisiti ed evitare in futuro di sviluppare concetti diversi in base alla personale interpretazione di una situazione.
 A fine sprint il team risulta integrato e motivato nel procedere.
-
-## Sprint Review
-Durante la review è stata una revisione dei documenti prodotti dal team insieme al Committente e al Product Owner. Entrambi hanno concordato che il goal dello sprint è stato raggiunto e che il team è pronto a svolgere il progetto nei prossimi sprint.
 
 # Sprint 2022 11 02 (2nd sprint)
 
@@ -19,20 +19,24 @@ L'obiettivo di questo sprint è stato quello di preparare l'ambiente di sviluppo
 
 Continuous Integration, scrivere relazione
 
-## Sprint Retrospective
-Il team non ha riscontrato delle grosse difficoltà durante questo sprint, come quello precedente il carico di lavoro non è stato molto elevato. In questa fase è stato necessario permettere ai membri team di esplorare gli strumenti e l'ambiente di lavoro. Inoltre è stata parzialmente implementata la Continuous Integration, è previsto di concluderla nel prossimo sprint.
-
 ## Sprint Review
 In questo sprint non è stato coinvolto il Committente data la forte natura tecnica di esso, mentre lo Scrum Master e il Product Owner hanno formalizzato i requisiti in un documento.
+
+## Sprint Retrospective
+Il team non ha riscontrato delle grosse difficoltà durante questo sprint, come quello precedente il carico di lavoro non è stato molto elevato. In questa fase è stato necessario permettere ai membri team di esplorare gli strumenti e l'ambiente di lavoro. Inoltre è stata parzialmente implementata la Continuous Integration, è previsto di concluderla nel prossimo sprint.
 
 # Sprint 2022 11 09 (3rd sprint)
 
 ## Sprint Goal
-L'obiettivo di questo sprint, consiste nel realizzare le funzionalità di base per poter impostare l'ambiente della simulazione.
+L'obiettivo di questo sprint consiste nel realizzare l'interfaccia grafica di base e la logica di base degli stati.
 
-## Sprint Retrospective
+## Sprint Backlog
 
 ## Sprint Review
+Alla fine dello sprint è stato coinvolto il Committente in modo da avere il suo feedback sul primo prototipo realizzato.
+
+## Sprint Retrospective
+Il team è riuscito a rispettare la scadenza entro la quale sviluppare i goal di questo sprint. Questa riunione ha portato anche l'attenzione sulla qualità del codice prodotto e tutti i membri sono stati d'accordo nel cercare di migliorare sia quello già scritto che quello futuro per renderlo più idiomatico.
 
 # Sprint 2022 11 16 (4th sprint)
 
