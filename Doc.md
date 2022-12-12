@@ -68,12 +68,13 @@ Il team è soddisfatto di essere riuscito a concludere nei tempi previsti questo
 L'obiettivo di questo sprint è quello di aggiungere tutte le funzionalità rimanenti al progetto
 
 ## Sprint Backlog
-La funzionalità di modifica parametri da UI è stata scartata per mancanza di tempo e risorse
+La funzionalità di modifica parametri da UI è stata scartata per mancanza di tempo e risorse, per questo non sarà inclusa nella versione finale.
 
 ## Sprint Review
+Analizzando il risultato dello sprint il Committente, il Product Owner e il team sono stati soddisfatti del risultato ottenuto. Il Product Owner richiede comunque al team di perfezionare il progetto nella sua interezza durante l'ultima settimana e di revisionarlo prima della consegna finale.
 
 ## Sprint Retrospective
-
+Il team non ha riscontrato altri problemi e difficoltà, apprestandosi a rifinire gli ultimi dettagli. 
 
 # Sprint 2022 12 12 (7th sprint)
 
