@@ -1,7 +1,7 @@
 # Sprint 2022 10 26 (1st sprint)
 
 ## Sprint Goal
-L'obiettivo di questo sprint è stato quello di definire e puntualizzare i requisiti di sviluppo del progetto.
+L'obiettivo di questo sprint è quello di definire e puntualizzare i requisiti di sviluppo del progetto.
 
 requisiti e mockup da aggiungere
 
@@ -15,7 +15,7 @@ A fine sprint il team risulta integrato e motivato nel procedere.
 # Sprint 2022 11 02 (2nd sprint)
 
 ## Sprint Goal
-L'obiettivo di questo sprint è stato quello di preparare l'ambiente di sviluppo e dividere il progetto in user stories da assegnare al team.
+L'obiettivo di questo sprint è quello di preparare l'ambiente di sviluppo e dividere il progetto in user stories da assegnare al team.
 
 Continuous Integration, scrivere relazione
 
@@ -41,20 +41,26 @@ Il team è riuscito a rispettare la scadenza entro la quale sviluppare i goal di
 # Sprint 2022 11 16 (4th sprint)
 
 ## Sprint Goal
-L'obiettivo di questo sprint, consiste nel realizzare le funzionalità di base per poter impostare l'ambiente della simulazione.
-
-## Sprint Retrospective
+L'obiettivo di questo sprint è quello di personalizzare la simulazione con il caricamento dei parametri, l'interazione con l'utente per la sospensione del programma e la logica del movimento dell'esercito.
 
 ## Sprint Review
+Alla data prevista di fine sprint i goal non sono stati raggiunti quindi è stato deciso di estendere la durata dello sprint attuale per concludere con successo tutti i compiti assegnati.
+
+Al termine dei giorni aggiuntivi il team si è messo in pari con lo sviluppo ed è stata effettuata una revisione approfondita per evitare la stessa situazione in futuro e integrare correttamente i nuovi componenti al progetto.
+
+## Sprint Retrospective
+A fine sprint il team si è accorto che i motivi per cui non è stato possibile raggiungere il goal entro una settimana sono stati: il carico di lavoro molto elevato e alcuni contrattempi personali.
 
 # Sprint 2022 11 28 (5th sprint)
 
 ## Sprint Goal
-L'obiettivo di questo sprint, consiste nel realizzare le funzionalità di base per poter impostare l'ambiente della simulazione.
-
-## Sprint Retrospective
+L'obiettivo di questo sprint è quello di ottenere l'aggiornamento degli stati e degli eserciti durante la simulazione
 
 ## Sprint Review
+
+
+## Sprint Retrospective
+Il team è soddisfatto di essere riuscito a concludere nei tempi previsti questo sprint, implementando le meccaniche core della simulazione. Dopo l'ultima settimana il morale è più alto e i membri sono fiduciosi di rispettare anche il prossimo goal e la deadline finale.
 
 # Sprint 2022 12 05 (6th sprint)
 
@@ -68,7 +74,7 @@ L'obiettivo di questo sprint, consiste nel realizzare le funzionalità di base p
 # Sprint 2022 12 12 (7th sprint)
 
 ## Sprint Goal
-L'obiettivo di questo sprint, consiste nel realizzare le funzionalità di base per poter impostare l'ambiente della simulazione.
+L'obiettivo di questo sprint è quello di terminare e perfezionare il progetto entro la deadline prevista
 
 ## Sprint Retrospective
 
