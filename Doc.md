@@ -1,7 +1,7 @@
 # Sprint 2022 10 26 (1st sprint)
 
 ## Sprint Goal
-L'obiettivo di questo sprint, consiste nel realizzare le funzionalità di base per poter impostare l'ambiente della simulazione.
+L'obiettivo di questo sprint è stato quello di definire e puntualizzare i requisiti di sviluppo del progetto
 
 ## Sprint Retrospective
 
