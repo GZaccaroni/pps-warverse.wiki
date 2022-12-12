@@ -4,6 +4,7 @@
 L'obiettivo di questo sprint è stato quello di definire e puntualizzare i requisiti di sviluppo del progetto
 
 ## Sprint Retrospective
+La scelta di utilizzare più tempo per definire i parametri e il comportamento del sistema è stata fatta per allineare tutto il team sui requisiti ed evitare in futuro di sviluppare concetti diversi in base alla personale interpretazione di una situazione.
 
 ## Sprint Review
 
@@ -15,7 +16,6 @@ L'obiettivo di questo sprint, consiste nel realizzare le funzionalità di base p
 ## Sprint Retrospective
 
 ## Sprint Review
-
 
 # Sprint 2022 11 09 (3rd sprint)
 
