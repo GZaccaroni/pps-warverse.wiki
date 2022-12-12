@@ -57,7 +57,7 @@ A fine sprint il team si è accorto che i motivi per cui non è stato possibile 
 L'obiettivo di questo sprint è quello di ottenere l'aggiornamento degli stati e degli eserciti durante la simulazione
 
 ## Sprint Review
-
+Il Product Owner è rimasto soddisfatto dei progressi fatti dal team anche se ha notato la necessità di aggiungere più test e documentazione per i componenti sviluppati. Sarà quindi un obiettivo in più da aggiungere per gli ultimi sprint.
 
 ## Sprint Retrospective
 Il team è soddisfatto di essere riuscito a concludere nei tempi previsti questo sprint, implementando le meccaniche core della simulazione. Dopo l'ultima settimana il morale è più alto e i membri sono fiduciosi di rispettare anche il prossimo goal e la deadline finale.
@@ -65,11 +65,15 @@ Il team è soddisfatto di essere riuscito a concludere nei tempi previsti questo
 # Sprint 2022 12 05 (6th sprint)
 
 ## Sprint Goal
-L'obiettivo di questo sprint, consiste nel realizzare le funzionalità di base per poter impostare l'ambiente della simulazione.
+L'obiettivo di questo sprint è quello di aggiungere tutte le funzionalità rimanenti al progetto
+
+## Sprint Backlog
+La funzionalità di modifica parametri da UI è stata scartata per mancanza di tempo e risorse
+
+## Sprint Review
 
 ## Sprint Retrospective
 
-## Sprint Review
 
 # Sprint 2022 12 12 (7th sprint)
 
