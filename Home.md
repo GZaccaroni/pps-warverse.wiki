@@ -21,7 +21,7 @@ Durante la guerra le unità di precisione si sposteranno verso le unità nemiche
 
 Una guerra si considera conclusa nel momento in cui avviene una o più di queste condizioni:
 * L'esercito viene completamente sconfitto (il numero di unità dell'esercito è zero)
-* La popolazione scende del 75% allora lo stato sarà sconfitto
+* La popolazione scende a zero allora lo stato sarà sconfitto
 * Lo stato termina le risorse
 
 Al termine di una guerra, se non ci sono altre guerre da combattere, l'esercito vincitore si inizia a muovere verso il centro del proprio stato.
