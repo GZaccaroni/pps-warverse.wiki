@@ -53,3 +53,12 @@ L'obiettivo di questo sprint, consiste nel realizzare le funzionalità di base p
 
 ## Sprint Review
 
+# Sprint 2022 12 12 (7th sprint)
+
+## Sprint Goal
+L'obiettivo di questo sprint, consiste nel realizzare le funzionalità di base per poter impostare l'ambiente della simulazione.
+
+## Sprint Retrospective
+
+## Sprint Review
+
