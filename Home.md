@@ -18,4 +18,4 @@ Benvenuto alla Wiki di Warverse!
 
 [Capitolo 7: User Guide](https://github.com/GZaccaroni/pps-warverse/wiki/7.-User-Guide)
 
-[Capitolo 8: Doc](https://github.com/GZaccaroni/pps-warverse/wiki/8.-Doc)
+[Capitolo 8: Sprint Reports](https://github.com/GZaccaroni/pps-warverse/wiki/8.-Doc)
